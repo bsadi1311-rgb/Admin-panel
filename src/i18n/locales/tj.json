@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "dashboard": "Дашборд",
+    "orders": "Фармоишҳо",
+    "products": "Маҳсулот",
+    "other": "Дигар",
+    "users": "Корбарон"
+  },
+  "common": {
+    "search": "Ҷустуҷӯ...",
+    "save": "Нигоҳ доштан",
+    "cancel": "Бекор кардан",
+    "create": "Эҷод кардан",
+    "edit": "Таҳрир",
+    "delete": "Нест кардан",
+    "add": "Илова кардан",
+    "confirm": "Тасдиқ",
+    "results": "Натиҷаҳо",
+    "actions": "Амал",
+    "areYouSure": "Шумо мутмаин ҳастед?",
+    "cannotUndo": "Ин амалро бекор кардан мумкин нест.",
+    "loading": "Боргузорӣ...",
+    "noResults": "Чизе ёфт нашуд"
+  },
+  "header": {
+    "searchPlaceholder": "Ҷустуҷӯ...",
+    "profile": "Профил",
+    "logout": "Баромад",
+    "language": "Забон",
+    "theme": "Мавзӯъ"
+  },
+  "auth": {
+    "login": "Ворид шудан",
+    "loginSubtitle": "Барои воридшавӣ маълумоти худро ворид кунед",
+    "username": "Номи корбар",
+    "password": "Парол",
+    "forgotPassword": "Паролро фаромӯш кардед?",
+    "noAccount": "Ҳисоб надоред?",
+    "signUp": "Бақайдгирӣ",
+    "register": "Эҷоди ҳисоб",
+    "registerSubtitle": "Бақайдгирии ҳисоби нави админ",
+    "email": "Email",
+    "phone": "Рақами телефон",
+    "confirmPassword": "Паролро такрор кунед",
+    "haveAccount": "Аллакай ҳисоб доред?",
+    "welcome": "Ба панели админ хуш омадед"
+  },
+  "products": {
+    "title": "Маҳсулот",
+    "addProduct": "Илова кардани маҳсулот",
+    "emptyTitle": "Маҳсулоти нав илова кунед",
+    "emptyDescription": "Бо илова кардани маҳсулот ба фурӯш оғоз кунед. Шумо метавонед маҳсулотро ҳар вақт идора кунед.",
+    "inventory": "Мавҷудӣ",
+    "inStock": "{{count}} дар анбор",
+    "outOfStock": "Дар анбор нест",
+    "category": "Категория",
+    "price": "Нарх",
+    "product": "Маҳсулот",
+    "searchPlaceholder": "Ҷустуҷӯи маҳсулот..."
+  },
+  "orders": {
+    "title": "Фармоишҳо",
+    "addOrder": "Илова кардани фармоиш",
+    "emptyTitle": "Ҳоло фармоиш нест",
+    "emptyDescription": "Ҳамаи фармоишҳои ояндаи мағозаи шумо дар ин саҳифа намоиш дода мешаванд.",
+    "orderNo": "Фармоиш №",
+    "date": "Сана",
+    "customer": "Харидор",
+    "payment": "Пардохт",
+    "orderStatus": "Ҳолати фармоиш",
+    "total": "Ҳамагӣ",
+    "searchPlaceholder": "Ҷустуҷӯи фармоишҳо..."
+  },
+  "categories": {
+    "title": "Категорияҳо",
+    "subCategories": "Зеркатегорияҳо",
+    "brands": "Брендҳо",
+    "banners": "Баннерҳо",
+    "addNew": "Илова кардан",
+    "addCategory": "Илова кардани категория",
+    "editCategory": "Таҳрири категория",
+    "addNewCategory": "Категорияи нав",
+    "categoryName": "Номи категория",
+    "categoryImage": "Тасвири категория",
+    "selectImage": "Интихоби тасвир",
+    "changeImage": "Тағйири тасвир",
+    "searchPlaceholder": "Ҷустуҷӯи категорияҳо...",
+    "noneTitle": "Ҳоло категория нест",
+    "noneFound": "Категория ёфт нашуд",
+    "deleteTitle": "Категорияро нест кунед?",
+    "deleteDescription": "Ин амалро бекор кардан мумкин нест. Категория тамоман нест карда мешавад."
+  },
+  "users": {
+    "title": "Корбарон",
+    "user": "Корбар",
+    "email": "Email",
+    "phone": "Телефон",
+    "roles": "Нақшҳо",
+    "searchPlaceholder": "Ҷустуҷӯ аз рӯи номи корбар...",
+    "manageRoles": "Идораи нақшҳо",
+    "deleteUser": "Корбарро нест кунед?"
+  },
+  "banners": {
+    "mainSliders": "Слайдерҳои асосӣ",
+    "banner": "Баннер",
+    "subtitle": "Зерсарлавҳа",
+    "title": "Сарлавҳа",
+    "categories": "Категорияҳо",
+    "countdown": "Таймери ҳисоб"
+  }
+}

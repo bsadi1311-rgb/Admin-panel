@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "orders": "Orders",
+    "products": "Products",
+    "other": "Other",
+    "users": "Users"
+  },
+  "common": {
+    "search": "Search...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "confirm": "Confirm",
+    "results": "Results",
+    "actions": "Action",
+    "areYouSure": "Are you sure?",
+    "cannotUndo": "This action cannot be undone.",
+    "loading": "Loading...",
+    "noResults": "No results found"
+  },
+  "header": {
+    "searchPlaceholder": "Search...",
+    "profile": "Profile",
+    "logout": "Logout",
+    "language": "Language",
+    "theme": "Theme"
+  },
+  "auth": {
+    "login": "Log in",
+    "loginSubtitle": "Enter your credentials to access the panel",
+    "username": "Username",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up",
+    "register": "Create account",
+    "registerSubtitle": "Register a new admin account",
+    "email": "Email",
+    "phone": "Phone number",
+    "confirmPassword": "Confirm password",
+    "haveAccount": "Already have an account?",
+    "welcome": "Welcome to admin panel"
+  },
+  "products": {
+    "title": "Products",
+    "addProduct": "Add product",
+    "emptyTitle": "Add new products",
+    "emptyDescription": "Start making sales by adding your products. You can import and manage your products at any time.",
+    "inventory": "Inventory",
+    "inStock": "{{count}} in stock",
+    "outOfStock": "Out of Stock",
+    "category": "Category",
+    "price": "Price",
+    "product": "Product",
+    "searchPlaceholder": "Search products..."
+  },
+  "orders": {
+    "title": "Orders",
+    "addOrder": "Add order",
+    "emptyTitle": "No Orders Yet",
+    "emptyDescription": "All the upcoming orders from your store will be visible in this page. You can add orders by yourself if you sell offline.",
+    "orderNo": "Order #",
+    "date": "Date",
+    "customer": "Customer",
+    "payment": "Payment",
+    "orderStatus": "Order Status",
+    "total": "Total",
+    "searchPlaceholder": "Search orders..."
+  },
+  "categories": {
+    "title": "Categories",
+    "subCategories": "Sub-Categories",
+    "brands": "Brands",
+    "banners": "Banners",
+    "addNew": "Add new",
+    "addCategory": "Add category",
+    "editCategory": "Edit category",
+    "addNewCategory": "Add new category",
+    "categoryName": "Category name",
+    "categoryImage": "Category image",
+    "selectImage": "Select image",
+    "changeImage": "Change image",
+    "searchPlaceholder": "Search categories...",
+    "noneTitle": "No categories yet",
+    "noneFound": "No categories found",
+    "deleteTitle": "Delete category?",
+    "deleteDescription": "This action cannot be undone. The category will be permanently removed."
+  },
+  "users": {
+    "title": "Users",
+    "user": "User",
+    "email": "Email",
+    "phone": "Phone",
+    "roles": "Roles",
+    "searchPlaceholder": "Search by username...",
+    "manageRoles": "Manage roles",
+    "deleteUser": "Delete user?"
+  },
+  "banners": {
+    "mainSliders": "Main sliders",
+    "banner": "Banner",
+    "subtitle": "Subtitle",
+    "title": "Title",
+    "categories": "Categories",
+    "countdown": "Countdown timer"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "dashboard": "Дашборд",
+    "orders": "Заказы",
+    "products": "Товары",
+    "other": "Другое",
+    "users": "Пользователи"
+  },
+  "common": {
+    "search": "Поиск...",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "create": "Создать",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "add": "Добавить",
+    "confirm": "Подтвердить",
+    "results": "Результатов",
+    "actions": "Действие",
+    "areYouSure": "Вы уверены?",
+    "cannotUndo": "Это действие нельзя отменить.",
+    "loading": "Загрузка...",
+    "noResults": "Ничего не найдено"
+  },
+  "header": {
+    "searchPlaceholder": "Поиск...",
+    "profile": "Профиль",
+    "logout": "Выйти",
+    "language": "Язык",
+    "theme": "Тема"
+  },
+  "auth": {
+    "login": "Войти",
+    "loginSubtitle": "Введите данные для входа в панель",
+    "username": "Имя пользователя",
+    "password": "Пароль",
+    "forgotPassword": "Забыли пароль?",
+    "noAccount": "Нет аккаунта?",
+    "signUp": "Регистрация",
+    "register": "Создать аккаунт",
+    "registerSubtitle": "Зарегистрировать новый аккаунт администратора",
+    "email": "Email",
+    "phone": "Номер телефона",
+    "confirmPassword": "Повторите пароль",
+    "haveAccount": "Уже есть аккаунт?",
+    "welcome": "Добро пожаловать в админ-панель"
+  },
+  "products": {
+    "title": "Товары",
+    "addProduct": "Добавить товар",
+    "emptyTitle": "Добавьте новые товары",
+    "emptyDescription": "Начните продавать, добавив свои товары. Вы можете импортировать и управлять товарами в любое время.",
+    "inventory": "Наличие",
+    "inStock": "{{count}} в наличии",
+    "outOfStock": "Нет в наличии",
+    "category": "Категория",
+    "price": "Цена",
+    "product": "Товар",
+    "searchPlaceholder": "Поиск товаров..."
+  },
+  "orders": {
+    "title": "Заказы",
+    "addOrder": "Добавить заказ",
+    "emptyTitle": "Пока нет заказов",
+    "emptyDescription": "Все будущие заказы из вашего магазина будут отображаться на этой странице. Вы можете добавлять заказы самостоятельно, если продаёте офлайн.",
+    "orderNo": "Заказ №",
+    "date": "Дата",
+    "customer": "Покупатель",
+    "payment": "Оплата",
+    "orderStatus": "Статус заказа",
+    "total": "Итого",
+    "searchPlaceholder": "Поиск заказов..."
+  },
+  "categories": {
+    "title": "Категории",
+    "subCategories": "Подкатегории",
+    "brands": "Бренды",
+    "banners": "Баннеры",
+    "addNew": "Добавить",
+    "addCategory": "Добавить категорию",
+    "editCategory": "Изменить категорию",
+    "addNewCategory": "Новая категория",
+    "categoryName": "Название категории",
+    "categoryImage": "Изображение категории",
+    "selectImage": "Выбрать изображение",
+    "changeImage": "Изменить изображение",
+    "searchPlaceholder": "Поиск категорий...",
+    "noneTitle": "Категорий пока нет",
+    "noneFound": "Категории не найдены",
+    "deleteTitle": "Удалить категорию?",
+    "deleteDescription": "Это действие нельзя отменить. Категория будет удалена безвозвратно."
+  },
+  "users": {
+    "title": "Пользователи",
+    "user": "Пользователь",
+    "email": "Email",
+    "phone": "Телефон",
+    "roles": "Роли",
+    "searchPlaceholder": "Поиск по имени пользователя...",
+    "manageRoles": "Управление ролями",
+    "deleteUser": "Удалить пользователя?"
+  },
+  "banners": {
+    "mainSliders": "Главные слайдеры",
+    "banner": "Баннер",
+    "subtitle": "Подзаголовок",
+    "title": "Заголовок",
+    "categories": "Категории",
+    "countdown": "Таймер обратного отсчёта"
+  }
+}
